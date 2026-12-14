@@ -1,0 +1,15 @@
+venv/
+datasets/
+models/
+runs/
+temp/
+pip-cache/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.onnx
+*.engine
+.ipynb_checkpoints/
+
+third_party/bevfusion/
