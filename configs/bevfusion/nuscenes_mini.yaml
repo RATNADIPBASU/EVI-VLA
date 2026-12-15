@@ -1,0 +1,43 @@
+# Reference configuration for the completed nuScenes-mini baseline.
+# The model architecture is configured by the upstream YAML in third_party/bevfusion.
+experiment:
+  name: bevfusion_nuscenes_mini_camera_lidar
+  dataset: nuScenes-mini
+  version: v1.0-mini
+  train_samples: 323
+  validation_samples: 81
+
+model:
+  name: BEVFusion
+  task: 3d_object_detection
+  modalities:
+    camera: true
+    lidar: true
+    radar: false
+    map: false
+  upstream_config: configs/nuscenes/det/transfusion/secfpn/camera+lidar/swint_v0p075/convfuser.yaml
+  pretrained_checkpoint: pretrained/bevfusion-det.pth
+
+environment:
+  python: "3.8.19"
+  pytorch: "1.10.1"
+  cuda_runtime: "11.3.1"
+  mmcv: "1.4.0"
+  mmdetection: "2.20.0"
+  numpy: "1.24.4"
+  gpu: "NVIDIA L4"
+
+baseline:
+  mAP: 0.5738
+  NDS: 0.5802
+  mATE: 0.4034
+  mASE: 0.4466
+  mAOE: 0.4641
+  mAVE: 0.4261
+  mAAE: 0.3267
+
+artifacts:
+  predictions: nuscenes_mini_predictions.pkl
+  evidence: bevfusion_evidence.json
+  metrics: results/BEVFusion/evaluation_metrics.json
+  storage: "Large artifacts are stored in Google Drive, not Git."
