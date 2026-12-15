@@ -1,0 +1,16 @@
+{
+  "dataset": "nuScenes-mini",
+  "validation_samples": 81,
+  "model": "Pretrained BEVFusion",
+  "sensors": [
+    "camera",
+    "lidar"
+  ],
+  "mAP": 0.5738,
+  "NDS": 0.5802,
+  "mATE": 0.4034,
+  "mASE": 0.4466,
+  "mAOE": 0.4641,
+  "mAVE": 0.4261,
+  "mAAE": 0.3267
+}
