@@ -1,0 +1,6 @@
+Condition,mAP_percent,NDS_percent,Diagnostic_precision_percent,Diagnostic_recall_percent,Diagnostic_ECE,Diagnostic_Brier
+Clean,57.07,57.88,21.6,92.01,0.075,0.0608
+Camera blur moderate,56.81,57.55,21.62,92.12,0.0761,0.0624
+Camera blur severe,54.94,56.89,21.45,91.59,0.0986,0.0767
+LiDAR 50%,55.04,56.56,21.42,91.33,0.0889,0.071
+LiDAR 25%,51.65,54.57,20.92,89.27,0.1042,0.0854

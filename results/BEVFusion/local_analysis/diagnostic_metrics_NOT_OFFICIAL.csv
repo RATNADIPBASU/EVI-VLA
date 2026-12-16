@@ -1,0 +1,6 @@
+﻿condition,TP,FP,FN,diagnostic_precision,diagnostic_recall,matching_rule,status,diagnostic_ECE,diagnostic_Brier
+clean,3490,12670,303,0.21596534653465346,0.9201160031637227,same class + greedy XY centre distance <= 2m,diagnostic only; not official nuScenes metric,0.0750237769972865,0.06083741020595343
+camera_blur_moderate,3494,12670,299,0.21615936649344222,0.9211705773793831,same class + greedy XY centre distance <= 2m,diagnostic only; not official nuScenes metric,0.07606563995716979,0.06238340484447613
+camera_blur_severe,3474,12725,319,0.21445768257299833,0.9158977063010809,same class + greedy XY centre distance <= 2m,diagnostic only; not official nuScenes metric,0.09859777667712441,0.07670003060742524
+lidar_50pct,3464,12706,329,0.21422387136672852,0.9132612707619299,same class + greedy XY centre distance <= 2m,diagnostic only; not official nuScenes metric,0.08891800989246545,0.07103286956524024
+lidar_25pct,3386,12802,407,0.20916728440820362,0.8926970735565516,same class + greedy XY centre distance <= 2m,diagnostic only; not official nuScenes metric,0.10423913531784133,0.08541051248866842
