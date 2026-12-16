@@ -1,0 +1,27 @@
+{
+  "clean": {
+    "matched": 16160,
+    "total": 16160,
+    "match_percent": 100.0
+  },
+  "camera_blur_moderate": {
+    "matched": 16164,
+    "total": 16164,
+    "match_percent": 100.0
+  },
+  "camera_blur_severe": {
+    "matched": 16199,
+    "total": 16199,
+    "match_percent": 100.0
+  },
+  "lidar_50pct": {
+    "matched": 16170,
+    "total": 16170,
+    "match_percent": 100.0
+  },
+  "lidar_25pct": {
+    "matched": 16188,
+    "total": 16188,
+    "match_percent": 100.0
+  }
+}
